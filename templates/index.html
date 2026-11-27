@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#21132e">
+  <meta name="description" content="Uma aventura romana especial para a Princesinha Raila, feita por Dri.">
+  <title>Princesinha Raila — Aventura em Roma</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="laurel">❧</span><div><small>UMA AVENTURA ESPECIAL</small><strong>PRINCESINHA RAILA</strong></div><span class="laurel mirror">❧</span></div>
+      <div class="credit">Feito por <b>Dri</b> ♥</div>
+    </header>
+
+    <section class="game-frame">
+      <div class="hud">
+        <div class="hud-item"><span>🪙</span><b id="coins">000</b></div>
+        <div class="hud-item"><span>❤️</span><b id="lives">3</b></div>
+        <div class="level-name">ROMA ANTIGA <span>•</span> FASE 1</div>
+        <div class="hud-item score"><span>⭐</span><b id="score">0000</b></div>
+      </div>
+      <canvas id="game" width="960" height="540" aria-label="Jogo de plataforma da Princesinha Raila"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <div class="crown">♛</div>
+          <p class="eyebrow">O IMPÉRIO PRECISA DE UMA HEROÍNA</p>
+          <h1>Princesinha<br><em>Raila</em></h1>
+          <p class="intro">Uma aventura pelos caminhos da Roma Antiga está começando. Corra, pule, reúna moedas de ouro e mostre a coragem da princesa!</p>
+          <div class="dedication">“Um jogo especial, feito com carinho por <b>Dri</b>, só para você.”</div>
+          <button id="startBtn" class="main-btn">COMEÇAR A AVENTURA <span>➜</span></button>
+          <div class="howto">← → mover &nbsp; • &nbsp; ESPAÇO pular &nbsp; • &nbsp; pise nos inimigos!</div>
+        </div>
+      </div>
+      <div id="message" class="message hidden"></div>
+    </section>
+
+    <footer class="footer">
+      <span>🏛️ COLISEU • TEMPLOS • MOEDAS DE OURO</span>
+      <span>Uma princesa. Um destino. Uma aventura.</span>
+    </footer>
+
+    <div class="mobile-controls" aria-label="Controles para celular">
+      <button id="leftBtn" aria-label="Esquerda">◀</button>
+      <button id="rightBtn" aria-label="Direita">▶</button>
+      <button id="jumpBtn" class="jump" aria-label="Pular">PULAR ⤴</button>
+    </div>
+  </main>
+  <script src="{{ url_for('static', filename='game.js') }}"></script>
+</body>
+</html>
